@@ -1,0 +1,8 @@
+langgraph
+langchain
+langchain-litellm
+httpx
+typing_extensions
+langgraph-checkpoint-postgres
+psycopg[pool]
+python-dotenv
