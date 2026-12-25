@@ -6,3 +6,4 @@ typing_extensions
 langgraph-checkpoint-postgres
 psycopg[pool]
 python-dotenv
+langgraph-cli[inmem]
